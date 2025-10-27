@@ -1,0 +1,13 @@
+import os
+from pathlib import Path
+
+# Base working directory
+BASE = Path.home() / "drchoi_workdir"
+
+# Embedding model
+EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+
+# Paths
+CHUNKS_FILE = BASE / "chunks_30.jsonl"
+INDEX_PATH = BASE / "rag_dev" / "faiss_index.bin"
+META_PATH = BASE / "rag_dev" / "meta.jsonl"

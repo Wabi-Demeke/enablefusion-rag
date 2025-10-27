@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+gradio==4.44.0
+sentence-transformers
+faiss-cpu
+numpy
+scipy
+scikit-learn
+rank-bm25
+tqdm
+ujson
+requests
